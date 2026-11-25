@@ -20,5 +20,5 @@ I quickly adapt to new tasks and technologies, and I am always eager to develop 
 </ul>
 
 #### Work example:
-[Matopeli](https://github.com/Dulme8556/Matopeli)
+[Matopeli](https://github.com/Dulme8556/Matopeli) <br>
 [Svelte work example](https://github.com/Dulme8556/Svelte-work-example.git)
