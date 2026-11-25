@@ -1,5 +1,5 @@
 ## Hello!
-I'm an 18-year-old developer from Finland.
+I'm an 19-year-old developer from Finland.
 I graduated in Information and Communication Technology from Gradia.
 
 I have experience with multiple technologies, including SQL, C#, and Svelte.
@@ -21,3 +21,4 @@ I quickly adapt to new tasks and technologies, and I am always eager to develop 
 
 #### Work example:
 [Matopeli](https://github.com/Dulme8556/Matopeli)
+[Svelte work example](https://github.com/Dulme8556/Svelte-work-example.git)
